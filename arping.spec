@@ -24,6 +24,6 @@ the host blocks ping (all ICMP even)? Then you're screwed. Or you use arping.
 rm -rf %{buildroot}%{_includedir}
 
 %files
-%doc README extra/arping-scan-net.sh
+%doc README.md extra/arping-scan-net.sh
 %attr(0755,root,root) %{_sbindir}/*
 %attr(0644,root,root) %{_mandir}/man8/%{name}.8*
