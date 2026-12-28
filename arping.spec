@@ -1,6 +1,6 @@
 Summary:	ARP Ping
 Name:		arping
-Version:	2.29
+Version:	2.30
 Release:	1
 License:	GPLv2+
 Group:		Networking/Other
